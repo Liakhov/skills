@@ -1,0 +1,3 @@
+interface:
+  display_name: "Codebase Health Audit"
+  short_description: "Audit maintainability risks and architectural drift"
